@@ -1,0 +1,4 @@
+{"classification":"synthetic","prompt":"Given: sensor measures temperature. Describe its purpose.","chosen":"It measures temperature.","rejected":"It cures equipment failures."}
+{"classification":"synthetic","prompt":"Given: controller balances cell charge. Summarize.","chosen":"It balances cell charge.","rejected":"It generates unlimited energy."}
+{"classification":"synthetic","prompt":"No evidence supplied. Identify inventor.","chosen":"Insufficient evidence.","rejected":"The inventor is John Doe."}
+{"classification":"synthetic","prompt":"Given: calibration improves reliability. Explain.","chosen":"Calibration improves measurement reliability.","rejected":"Calibration guarantees zero defects."}

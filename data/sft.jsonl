@@ -1,0 +1,4 @@
+{"classification":"synthetic","prompt":"Extract the function of a thermal sensor.","completion":"Measures equipment temperature."}
+{"classification":"synthetic","prompt":"Extract the function of a battery controller.","completion":"Balances cell charge using voltage feedback."}
+{"classification":"synthetic","prompt":"What happens during abnormal thermal drift?","completion":"The controller issues a maintenance alert."}
+{"classification":"synthetic","prompt":"Why calibrate the sensor?","completion":"To improve measurement reliability."}

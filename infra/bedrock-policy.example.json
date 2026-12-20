@@ -1,0 +1,1 @@
+{"Version":"2012-10-17","Statement":[{"Sid":"ApprovedModelsOnly","Effect":"Allow","Action":["bedrock:InvokeModel"],"Resource":["arn:aws:bedrock:us-east-1::foundation-model/amazon.titan-embed-text-v2:0","REPLACE_WITH_APPROVED_GENERATION_MODEL_OR_INFERENCE_PROFILE_ARN"]}]}
